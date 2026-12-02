@@ -6,6 +6,8 @@ members = ["crates/mv-touch", "crates/mv-keymap", "crates/mv-device", "app"]
 version = "0.1.0"
 edition = "2024"
 license = "AGPL-3.0-only"
+authors = ["quyen2867"]
+repository = "https://github.com/quyen2867/Mirrovex"
 
 [workspace.dependencies]
 # Pinned to a commit: multi-touch HID + display_stream are newer than the last crates.io release.

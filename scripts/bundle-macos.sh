@@ -14,7 +14,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>CFBundleIdentifier</key><string>dev.kryvanta.mirrovex</string>
+  <key>CFBundleIdentifier</key><string>dev.quyen2867.mirrovex</string>
   <key>CFBundleName</key><string>Mirrovex</string>
   <key>CFBundleDisplayName</key><string>Mirrovex</string>
   <key>CFBundleExecutable</key><string>mirrovex</string>

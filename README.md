@@ -2,7 +2,7 @@
 
 **Mirror and control an iPhone or Android phone from Windows or macOS.** Connect by USB and select the device type in Settings. iPhone supports multi-touch game controls; Android currently supports mirroring and one-finger mouse input through ADB.
 
-[Tiếng Việt](README.vi.md) · Developed by **Kryvanta** · See also [iDesk](https://github.com/Kryvanta/iDesk) for desktop mode on iPhone and iPad, and [Olyvexis](https://github.com/Kryvanta/Olyvexis) for Android.
+[Tiếng Việt](README.vi.md) · Developed by **quyen2867** · See also [iDesk](https://github.com/Kryvanta/iDesk) for desktop mode on iPhone and iPad, and [Olyvexis](https://github.com/Kryvanta/Olyvexis) for Android.
 
 > **Experimental.** Mirrovex needs **iOS 27+** with Developer Mode on. It uses the screen and touch services iOS 27 provides over USB, so nothing is installed on the iPhone and no jailbreak is needed. Tested with an iPhone 16 Pro on macOS; Windows builds are still being tested.
 
@@ -28,7 +28,7 @@
 Needs stable Rust (edition 2024).
 
 ```bash
-git clone https://github.com/Kryvanta/Mirrovex.git && cd Mirrovex
+git clone https://github.com/quyen2867/Mirrovex.git && cd Mirrovex
 cargo run --release -p mirrovex
 ```
 
@@ -73,4 +73,4 @@ Saved profiles live in `%APPDATA%\Mirrovex\profiles` (Windows) or `~/Library/App
 cargo test --workspace
 ```
 
-[AGPL-3.0](LICENSE) · © Kryvanta · Mirrovex is not affiliated with Apple or any game developer.
+[AGPL-3.0](LICENSE) · © quyen2867 · Mirrovex is not affiliated with Apple or any game developer.

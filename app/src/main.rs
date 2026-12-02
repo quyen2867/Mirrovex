@@ -51,7 +51,7 @@ fn main() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title("Mirrovex")
-            .with_app_id("dev.kryvanta.mirrovex")
+            .with_app_id("dev.quyen2867.mirrovex")
             .with_inner_size([1100.0, 560.0])
             .with_min_inner_size([520.0, 320.0]),
         vsync: true,

@@ -2,7 +2,7 @@
 
 **Phản chiếu và điều khiển iPhone hoặc điện thoại Android từ Windows hay macOS.** Cắm cáp USB rồi chọn loại thiết bị trong Cài đặt. iPhone hỗ trợ điều khiển game đa điểm; Android hiện hỗ trợ phản chiếu và thao tác chuột một ngón qua ADB.
 
-[English](README.md) · Phát triển bởi **Kryvanta** · Xem thêm [iDesk](https://github.com/Kryvanta/iDesk) cho chế độ desktop trên iPhone và iPad, và [Olyvexis](https://github.com/Kryvanta/Olyvexis) cho Android.
+[English](README.md) · Phát triển bởi **quyen2867** · Xem thêm [iDesk](https://github.com/Kryvanta/iDesk) cho chế độ desktop trên iPhone và iPad, và [Olyvexis](https://github.com/Kryvanta/Olyvexis) cho Android.
 
 > **Thử nghiệm.** Mirrovex cần **iOS 27+** và bật Developer Mode. App dùng dịch vụ màn hình và cảm ứng mà iOS 27 cung cấp qua USB, nên không cài gì lên iPhone và không cần jailbreak. Đã thử với iPhone 16 Pro trên macOS; bản Windows vẫn đang được kiểm thử.
 
@@ -28,7 +28,7 @@
 Cần Rust stable (edition 2024).
 
 ```bash
-git clone https://github.com/Kryvanta/Mirrovex.git && cd Mirrovex
+git clone https://github.com/quyen2867/Mirrovex.git && cd Mirrovex
 cargo run --release -p mirrovex
 ```
 
@@ -73,4 +73,4 @@ Profile đã lưu nằm ở `%APPDATA%\Mirrovex\profiles` (Windows) hoặc `~/Li
 cargo test --workspace
 ```
 
-[AGPL-3.0](LICENSE) · © Kryvanta · Mirrovex không liên quan tới Apple hay nhà phát triển game nào.
+[AGPL-3.0](LICENSE) · © quyen2867 · Mirrovex không liên quan tới Apple hay nhà phát triển game nào.
