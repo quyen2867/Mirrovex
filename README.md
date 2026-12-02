@@ -58,6 +58,27 @@ Mặc định cho Free Fire (HUD của iPhone 16 Pro): `WASD` di chuyển, `Alt`
 
 Profile đã lưu nằm ở `%APPDATA%\Mirrovex\profiles` (Windows) hoặc `~/Library/Application Support/Mirrovex/profiles` (macOS).
 
+## Xử lý sự cố
+
+### macOS: mở từ Dock báo "không tìm thấy ffmpeg"
+
+App mở từ Dock chỉ thấy `PATH` mặc định (`/usr/bin:/bin:/usr/sbin:/sbin`), không có `/opt/homebrew/bin` của Homebrew, nên Mirrovex không tìm thấy `ffmpeg` dù đã `brew install ffmpeg`. Cách xử lý:
+
+- Mở từ Terminal: `open -a Mirrovex` (app hưởng `PATH` của Terminal).
+- Sửa vĩnh viễn: tạo LaunchAgent chạy `launchctl setenv PATH "/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"` lúc đăng nhập (`~/Library/LaunchAgents/com.user.homebrew-path.plist`), rồi khởi động lại Dock (`killall Dock`) để Dock nhận môi trường mới. Lưu ý process của app tên là `mirrovex` (chữ thường).
+
+### iPhone: lặp lại "chưa mount Developer Disk Image"
+
+Mirrovex không tự mount Developer Disk Image; nó chỉ kết nối tới `displayservice`, mà dịch vụ này cần image đã được mount sẵn. Mount một lần bằng Xcode (cắm iPhone vào rồi để Xcode chuẩn bị) hoặc bằng pymobiledevice3:
+
+```bash
+brew install pipx
+pipx install pymobiledevice3
+pymobiledevice3 mounter auto-mount
+```
+
+(Homebrew không có gói pymobiledevice3.) Image giữ nguyên cho tới khi khởi động lại iPhone hoặc cập nhật iOS. iPhone cũng cần mở khoá, đã bấm Tin cậy (Finder thấy máy) và đã bật Developer Mode.
+
 ## Phát triển
 
 | Thư mục | Vai trò |
