@@ -2,7 +2,7 @@
 
 **Phản chiếu và điều khiển iPhone hoặc điện thoại Android từ Windows hay macOS.** Cắm cáp USB rồi chọn loại thiết bị trong Cài đặt. iPhone hỗ trợ điều khiển game đa điểm; Android hiện hỗ trợ phản chiếu và thao tác chuột một ngón qua ADB.
 
-[English](README.md) · Phát triển bởi **quyen2867** · Xem thêm [iDesk](https://github.com/Kryvanta/iDesk) cho chế độ desktop trên iPhone và iPad, và [Olyvexis](https://github.com/Kryvanta/Olyvexis) cho Android.
+· Phát triển bởi **quyen2867** · Xem thêm [iDesk](https://github.com/Kryvanta/iDesk) cho chế độ desktop trên iPhone và iPad, và [Olyvexis](https://github.com/Kryvanta/Olyvexis) cho Android.
 
 > **Thử nghiệm.** Mirrovex cần **iOS 27+** và bật Developer Mode. App dùng dịch vụ màn hình và cảm ứng mà iOS 27 cung cấp qua USB, nên không cài gì lên iPhone và không cần jailbreak. Đã thử với iPhone 16 Pro trên macOS; bản Windows vẫn đang được kiểm thử.
 
